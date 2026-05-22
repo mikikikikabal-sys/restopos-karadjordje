@@ -1,0 +1,11 @@
+RESTOPOS TEST V9 - ODDO ISPRAVKA
+
+1. Raspakuj ZIP.
+2. Udji u folder.
+3. Dvoklik na POKRENI_RESTOPOS_TEST_V9_3010.bat
+4. Aplikacija se otvara na http://localhost:3010
+
+V9 promena:
+- Od-Do kartice gore sada koriste isti obracun kao zbirni preseci.
+- PDF, zbirni blok, promet kartice, najprodavaniji artikli i lista racuna treba da se slazu.
+- Ako je u periodu jedan placeni presek i jedan prazan presek, prikazuje se npr. 2 preseka, 1 racun, stvarni promet.
